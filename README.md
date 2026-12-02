@@ -8,7 +8,7 @@
 
 ## 💫 About Me:
 ✨ Started my coding journey as a curious CSIT student<br>
-🎓 Currently a CSIT 4th Semester Student<br>
+🎓 Currently a CSIT Student<br>
 💻 Learning React & sharpening my skills day by day<br>
 🌱 Always growing — one commit at a time<br>
 🎯 Goal: Become a Full Stack Developer<br>
