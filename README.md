@@ -11,7 +11,6 @@
 🎓 Currently a CSIT Student<br>
 💻 Learning React & sharpening my skills day by day<br>
 🌱 Always growing — one commit at a time<br>
-🎯 Goal: Become a Full Stack Developer<br>
 🌍 Based in Kathmandu, Nepal<br>
 ⚡ Fun fact: I debug better at midnight than at noon 🌙
 
